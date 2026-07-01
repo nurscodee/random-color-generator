@@ -6,7 +6,7 @@ This project was built to practice foundational JavaScript concepts, DOM manipul
 
 ## Live Demo
 
-[Live Demo]()
+[Live Demo](https://nurscodee.github.io/random-color-generator/)
 
 ## Features
 
